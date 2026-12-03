@@ -52,7 +52,7 @@ Giga Diamat превращает LLM из поверхностного гене�
 | :--- | :--- | :--- |
 | [**`Giga Diamat 9.3 RU.md`**](./Giga%20Diamat%209.3%20RU.md) | Русский | Полный системный промпт версии 9.3 на русском языке. Оптимален для русскоязычных диалогов и анализа русскоязычных источников. |
 | [**`Giga Diamat 9.3.md`**](./Giga%20Diamat%209.3.md) | English | Full System Prompt v9.3 in English. Designed for international research, English-language workflows, and cross-lingual analysis. |
-| [**`gemini-skill/giga-diamat/SKILL.md`**](./gemini-skill/giga-diamat/SKILL.md) | Русский | Готовый файл скилла (`SKILL.md` с YAML frontmatter `name: giga-diamat`) для прямой загрузки в приложение Gemini (**Upload skill / Skill hochladen**). |
+| [**`gemini-skill/giga-diamat/SKILL.md`**](./gemini-skill/giga-diamat/SKILL.md) | Русский | Готовый файл скилла (`SKILL.md` с YAML frontmatter `name: giga-diamat`) для прямой загрузки в приложение Gemini (**Upload skill / Загрузить скилл**). |
 
 ---
 
@@ -153,9 +153,9 @@ flowchart TD
 2. Убедитесь, что файл называется строго **`SKILL.md`** (не переименовывайте его): внутри уже настроен обязательный для Gemini заголовок YAML frontmatter (`---`, `name: giga-diamat` в `kebab-case` и поле `description`), а ниже идёт полный текст актуальной версии `Giga Diamat 9.3 RU`.
 
 ### Шаг 2. Загрузите скилл в Gemini
-1. Откройте [gemini.google.com](https://gemini.google.com/) и перейдите в раздел управления скиллами (**Skills** → **Upload skill** / **Загрузить скилл** / **Skill hochladen**).
+1. Откройте [gemini.google.com](https://gemini.google.com/) и перейдите в раздел управления скиллами (**Skills** → **Upload skill** / **Загрузить скилл**).
 2. Перетащите в окно загрузки папку `giga-diamat` (содержащую `SKILL.md`) либо выберите сам файл **`SKILL.md`** напрямую.
-3. Дождитесь валидации frontmatter и нажмите **Далее / Continue / Weiter** для сохранения скилла.
+3. Дождитесь валидации frontmatter и нажмите **Далее / Continue** для сохранения скилла.
 
 ### Шаг 3. Использование в чате
 1. В новом чате Gemini выберите доступную флагманскую модель (с режимом рассуждений / **Thinking**), подключите скилл **`giga-diamat`** (или вызовите его в запросе) и прикрепите материал: ссылку на YouTube, PDF, статью или вопрос.
